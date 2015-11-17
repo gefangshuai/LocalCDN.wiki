@@ -53,7 +53,7 @@ startup.bat
 
 `127.0.0.1 ajax.googleapis.com`
 
-## 提交代码并推送
+## 8. 提交代码并推送
 
 ```bast
 git add
